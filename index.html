@@ -709,9 +709,9 @@ function viewOverview(){
     L("IN/AT 全 φ 的曲包 ","Packs with IN/AT all φ: ")+donePacks+' / '+DATA.packs.length+L(" 個。FC 讀試算表 H 欄勾選，φ 自動算 FC。EZ/HD 的 ACC 尚未填入試算表，顯示為未記錄。",". FC comes from spreadsheet column H; φ counts as FC automatically. EZ/HD ACC is not in the spreadsheet yet and shows as not recorded.")+'</div></div></div>';
   h+='<h2>'+L("Phi 區","Phi Zone")+'<span class="hint">'+L("φ 譜面中定數最高的 3 張","Top 3 φ charts by constant")+'</span></h2><div class="b30grid phigrid">'+
     r.phi3.map(function(c,i){return bcard(c,"P"+(i+1));}).join("")+'</div>';
-  h+='<div class="suggest-grid"><section><h2>'+L("上位制霸建議","IN/AT Completion Picks")+'<span class="hint">'+L("IN/AT 清譜成本最低的前 2 個（基本工時＋定數指數：17.5≈3×17.1、5×16.8、10×16.2）","Top 2 by lowest clear cost (base work + constant exponential: 17.5 \u2248 3\u00d717.1, 5\u00d716.8, 10\u00d716.2)")+'</span></h2><div class="pack-grid">'+
+  h+='<div class="suggest-grid"><section><h2>'+L("上位制霸建議","IN/AT Completion Picks")+'<span class="hint">'+L("IN/AT 清譜成本最低的前 2 個","Top 2 by lowest IN/AT clear cost")+'</span></h2><div class="pack-grid">'+
     closest.map(function(x){return packCard(x.p,null,false,"inat");}).join("")+'</div></section>'+
-    '<section><h2>'+L("完整制霸建議","Full Completion Picks")+'<span class="hint">'+L("全難度清譜成本最低的前 2 個（基本工時＋定數指數：17.5≈3×17.1、5×16.8、10×16.2）","Top 2 by lowest clear cost (base work + constant exponential: 17.5 \u2248 3\u00d717.1, 5\u00d716.8, 10\u00d716.2)")+'</span></h2><div class="pack-grid">'+
+    '<section><h2>'+L("完整制霸建議","Full Completion Picks")+'<span class="hint">'+L("全難度清譜成本最低的前 2 個","Top 2 by lowest full clear cost")+'</span></h2><div class="pack-grid">'+
     closestFull.map(function(x){return packCard(x.p);}).join("")+'</div></section></div>';
   return h;
 }
